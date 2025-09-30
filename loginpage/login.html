@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HarmonyStream | Login & Sign Up</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <input type="checkbox" id="toggle" aria-hidden="true" />
+
+      <div class="form-container">
+        <!-- Sign Up Form -->
+        <div class="form sign-up">
+          <form id="signupForm">
+            <div class="logo">
+              <i class="fas fa-music"></i>
+              <span>HarmonyStream</span>
+            </div>
+            <h2>Create Account</h2>
+            <div class="input-group">
+              <i class="fas fa-user"></i>
+              <input type="text" placeholder="Full Name" required />
+            </div>
+            <div class="input-group">
+              <i class="fas fa-envelope"></i>
+              <input type="email" placeholder="Email" required />
+            </div>
+            <div class="input-group">
+              <i class="fas fa-lock"></i>
+              <input type="password" placeholder="Password" required />
+            </div>
+            <div class="input-group">
+              <i class="fas fa-lock"></i>
+              <input type="password" placeholder="Confirm Password" required />
+            </div>
+            <button type="submit" class="submit-btn">Sign Up</button>
+            <div class="divider">
+              <span>or sign up with</span>
+            </div>
+            <div class="social-login">
+              <button type="button" class="social-btn google">
+                <i class="fab fa-google"></i>
+                Google
+              </button>
+              <button type="button" class="social-btn facebook">
+                <i class="fab fa-facebook-f"></i>
+                Facebook
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Sign In Form -->
+        <div class="form sign-in">
+          <form id="signinForm">
+            <div class="logo">
+              <i class="fas fa-music"></i>
+              <span>HarmonyStream</span>
+            </div>
+            <h2>Welcome Back</h2>
+            <div class="input-group">
+              <i class="fas fa-envelope"></i>
+              <input type="email" placeholder="Email" required />
+            </div>
+            <div class="input-group">
+              <i class="fas fa-lock"></i>
+              <input type="password" placeholder="Password" required />
+            </div>
+            <div class="options">
+              <label class="remember">
+                <input type="checkbox" />
+                <span>Remember me</span>
+              </label>
+              <a href="#" class="forgot-password">Forgot Password?</a>
+            </div>
+            <button type="submit" class="submit-btn">Login</button>
+            <div class="divider">
+              <span>or login with</span>
+            </div>
+            <div class="social-login">
+              <button type="button" class="social-btn google">
+                <i class="fab fa-google"></i>
+                Google
+              </button>
+              <button type="button" class="social-btn facebook">
+                <i class="fab fa-facebook-f"></i>
+                Facebook
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="overlay-container">
+        <div class="overlay">
+          <div class="overlay-panel left">
+            <div class="content">
+              <h2>Welcome Back!</h2>
+              <p>
+                To keep connected with your music and playlists, please login
+                with your personal info
+              </p>
+              <label for="toggle" class="btn">Sign In</label>
+            </div>
+          </div>
+          <div class="overlay-panel right">
+            <div class="content">
+              <h2>Hello, Music Lover!</h2>
+              <p>
+                Enter your personal details and start your journey with millions
+                of songs
+              </p>
+              <label for="toggle" class="btn">Sign Up</label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="login.js"></script>
+  </body>
+</html>
